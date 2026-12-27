@@ -29,8 +29,8 @@ END AS status,
 CASE 
 	WHEN LOWER(TRIM(canal)) IN ('') THEN NULL
 	ELSE INITCAP(LOWER(TRIM(canal)))
-END AS canal
-FROM raw_commandes),
+END AS sales_channel
+FROM raw_orders),
 anti_duplicate AS (
 SELECT *, ROW_NUMBER()
 OVER(PARTITION BY order_id, client_id ORDER BY order_date DESC NULLS LAST) 
@@ -43,6 +43,6 @@ product,
 amount,
 order_date,
 status,
-canal
+sales_channel
 FROM anti_duplicate
 WHERE rn = 1;
