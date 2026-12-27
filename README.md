@@ -25,6 +25,7 @@ Clean using "TRIM", "LOWER", "INITCAP", "TO_DATE", "TO_TIMESTAMP", "NULLIF", "CA
 "main.py" executes the 6 SQL files in order, using "DROP TABLE IF EXISTS" so that the pipeline can be re-run.
 
 ## Structure
+```
 .
 ├── main.py
 ├── requirements.txt
@@ -36,7 +37,7 @@ Clean using "TRIM", "LOWER", "INITCAP", "TO_DATE", "TO_TIMESTAMP", "NULLIF", "CA
 │ ├── kpi_per_month.sql
 │ ├── kpi_per_city.sql
 │ └── kpi_per_product.sql
-
+```
 
 ## How to launch
 ```bash
